@@ -15,4 +15,11 @@ cask "ren" do
   depends_on macos: :monterey
 
   app "Ren.app"
+
+  zap trash: [
+    "~/Library/Application Support/Ren",
+    "~/Library/Caches/com.ren.cleaner",
+    "~/Library/Preferences/com.ren.cleaner.plist",
+    "~/Library/Saved Application State/com.ren.cleaner.savedState",
+  ]
 end
